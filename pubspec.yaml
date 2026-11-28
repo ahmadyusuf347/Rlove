@@ -1,10 +1,10 @@
 name: duachat
 description: Chat privat untuk 2 orang
-publish_to: 'none'
+publish_to: "none"
 version: 1.0.0+1
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
   flutter:
@@ -26,5 +26,5 @@ flutter_launcher_icons:
   android: true
   ios: false
   image_path: "assets/icon/icon.png"
-  adaptive_icon_background: "#FB6F92"
+  adaptive_icon_background: "#590D22"
   adaptive_icon_foreground: "assets/icon/icon_foreground.png"
