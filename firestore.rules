@@ -1,0 +1,12 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Hanya subkoleksi di dalam ruang (kode ruang = "password"). Daftar semua ruang tidak bisa dibaca.
+    match /rooms/{room}/{sub}/{doc} {
+      allow read: if true;
+      allow create, update: if request.resource.data.keys().size() < 10
+        && (!('text' in request.resource.data) || request.resource.data.text.size() <= 3000);
+      allow delete: if true;
+    }
+  }
+}
